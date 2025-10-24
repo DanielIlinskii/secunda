@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+.env.*
+*.log
+.idea/
+.vscode/
+venv/
+*.bak
+*.temp
+alembic/versions/*.pyc
+postgres_data/
